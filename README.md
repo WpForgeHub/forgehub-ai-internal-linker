@@ -26,6 +26,14 @@ BYOK AI internal linking assistant. Suggests top 3 relevant internal links with 
 | Orphan Page Detector (0 Inbound Internal Links Audit) | — | ✅ |
 | Keyword to URL Automation Rules (Safe Render-Time Auto-Linker) | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub AI Internal Linker WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-ai-internal-linker` to `/wp-content/plugins/`.
