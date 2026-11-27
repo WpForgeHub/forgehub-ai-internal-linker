@@ -1,0 +1,220 @@
+/* ForgeHub AI Internal Linker — WCAG 2.1 AA High-Contrast Admin Styles */
+.wpfh-ail-wrap {
+	max-width: 980px;
+	color: #0f172a;
+}
+
+.wpfh-ail-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 12px 0 20px;
+	padding: 20px 24px;
+	background: #0f172a;
+	color: #f8fafc;
+	border-radius: 10px;
+}
+
+.wpfh-ail-header h1 {
+	margin: 0 0 6px;
+	color: #ffffff;
+	font-size: 22px;
+	font-weight: 700;
+}
+
+.wpfh-ail-subtitle {
+	margin: 0;
+	color: #cbd5e1;
+	font-size: 13px;
+}
+
+.wpfh-ail-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.wpfh-ail-badge-free {
+	background: #0284c7;
+	color: #ffffff;
+}
+
+.wpfh-ail-badge-pro {
+	background: #059669;
+	color: #ffffff;
+}
+
+.wpfh-ail-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+	color: #0f172a;
+}
+
+.wpfh-ail-card h2 {
+	margin-top: 0;
+	color: #0f172a;
+	font-size: 17px;
+	border-bottom: 1px solid #e2e8f0;
+	padding-bottom: 10px;
+}
+
+.wpfh-ail-check-inline {
+	display: inline-block;
+	margin-right: 16px;
+	margin-bottom: 6px;
+	color: #0f172a;
+}
+
+.wpfh-ail-check-block {
+	display: block;
+	margin-bottom: 8px;
+	color: #0f172a;
+}
+
+.wpfh-ail-status {
+	margin-top: 10px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.wpfh-ail-status.is-success {
+	color: #047857;
+}
+
+.wpfh-ail-status.is-error {
+	color: #b91c1c;
+}
+
+.wpfh-ail-notice {
+	padding: 10px 12px;
+	border-radius: 6px;
+	margin-bottom: 12px;
+	font-size: 12.5px;
+}
+
+.wpfh-ail-notice-warn {
+	background: #fef3c7;
+	border: 1px solid #f59e0b;
+	color: #78350f;
+}
+
+.wpfh-ail-meta-intro {
+	margin-top: 0;
+	color: #334155;
+	font-size: 12.5px;
+}
+
+.wpfh-ail-meta-actions {
+	margin-bottom: 10px;
+}
+
+.wpfh-ail-suggest-btn {
+	width: 100%;
+	text-align: center;
+}
+
+.wpfh-ail-suggestion-item {
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 10px 12px;
+	margin-top: 10px;
+	background: #f8fafc;
+	color: #0f172a;
+}
+
+.wpfh-ail-suggestion-title {
+	font-weight: 700;
+	font-size: 13px;
+	color: #0f172a;
+	margin-bottom: 4px;
+}
+
+.wpfh-ail-suggestion-anchor {
+	font-size: 12px;
+	color: #0369a1;
+	margin-bottom: 4px;
+}
+
+.wpfh-ail-suggestion-reason {
+	font-size: 12px;
+	color: #334155;
+	margin-bottom: 8px;
+}
+
+.wpfh-ail-suggestion-btns {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+
+.wpfh-ail-pro-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin: 12px 0;
+}
+
+.wpfh-ail-progress-wrap {
+	width: 100%;
+	height: 12px;
+	background: #e2e8f0;
+	border-radius: 999px;
+	overflow: hidden;
+	margin: 10px 0;
+}
+
+.wpfh-ail-progress-bar {
+	width: 0%;
+	height: 100%;
+	background: #0284c7;
+	transition: width 0.25s ease;
+}
+
+.wpfh-ail-log {
+	max-height: 220px;
+	overflow-y: auto;
+	font-size: 12.5px;
+	color: #1e293b;
+}
+
+.wpfh-ail-log-entry {
+	padding: 4px 0;
+	border-bottom: 1px solid #f1f5f9;
+}
+
+.wpfh-ail-rules-table {
+	margin: 12px 0;
+}
+
+.wpfh-ail-rules-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.wpfh-ail-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 12px 4px;
+	color: #334155;
+	font-size: 13px;
+}
+
+.wpfh-ail-footer a {
+	color: #0369a1;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.wpfh-ail-footer a:hover {
+	text-decoration: underline;
+}
